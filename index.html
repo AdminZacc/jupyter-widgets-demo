@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Widget Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Widget Dashboard</h1>
+    <p>Explore and interact with custom Jupyter widgets below.</p>
+  </header>
+  <main>
+    <section class="widget-grid">
+      <!-- Widgets will be embedded here -->
+      <div class="widget-card">
+        <h2>Hello Widget</h2>
+        <div id="hello-widget"></div>
+      </div>
+      <div class="widget-card">
+        <h2>Interactive Widget</h2>
+        <div id="interactive-widget"></div>
+      </div>
+      <div class="widget-card">
+        <h2>Styled Widget</h2>
+        <div id="styled-widget"></div>
+      </div>
+    </section>
+    <section style="margin-top:2rem;">
+      <h3>How to embed your Jupyter widgets here:</h3>
+      <ol>
+        <li>In your Jupyter notebook, use <code>ipywidgets.embed.embed_minimal_html</code> to export your widget to an HTML snippet or file.</li>
+        <li>Copy the generated HTML/JS and paste it into the corresponding <code>div</code> above, or use a script to load it dynamically.</li>
+        <li>For live widgets, see the <a href="https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Embedding.html" target="_blank">ipywidgets embedding docs</a>.</li>
+      </ol>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Widget Dashboard Demo</p>
+  </footer>
+  <!-- Embed ipywidgets HTML manager for dynamic widget rendering -->
+  <script src="https://unpkg.com/@jupyter-widgets/html-manager@*/dist/embed-amd.js" crossorigin="anonymous"></script>
+  <!-- Example: dynamically load widget state here -->
+  <!--
+  <script>
+    // Example: fetch('hello_widget.json').then(...)
+    // Use the HTML manager to render widgets into the #hello-widget div
+  </script>
+  -->
+</body>
+</html>
