@@ -1,4 +1,3 @@
-
 # marimo notebook v0.1.0
 import marimo as mo
 import pandas as pd
